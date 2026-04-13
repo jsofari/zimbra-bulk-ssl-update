@@ -894,7 +894,7 @@ func (m model) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 func banner() string {
 	return styleBanner.Render(`
  ╔══════════════════════════════════════════════════╗
- ║   ZIMBRA SSL BULK UPDATER  ·  by validatech.net  ║
+ ║   ZIMBRA SSL BULK UPDATER  ·  by onebit.id       ║
  ╚══════════════════════════════════════════════════╝`) + "\n"
 }
 
